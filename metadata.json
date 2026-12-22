@@ -1,0 +1,6 @@
+{
+  "name": "Saraswati Classes – Smart Digital Campus",
+  "description": "Official public website for Saraswati Classes – Smart Digital Campus (Belaganj, Khizersarai, and Chakand, Gaya, Bihar). Offering Class 11th and 12th education in Arts and Science streams. Developed by SKv PARADISE – Hi-Tech Creative Agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
